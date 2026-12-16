@@ -17,8 +17,8 @@ and Jaundice. It has two modules
 
  File  What it does 
 ------
- `01_week3_experiments.ipynb`  TF-IDF + LR  NB  SVM  RF and DistilBERT baselines; pruning, quantization, coreset; ANOVA 
- `02_week4_coreset_alpha_mlp.ipynb`  Three-way hybrid coreset (k-Center + Uncertainty + Random) with a learnable α-MLP that predicts mixing weights 
+ `01_Experiments.ipynb`  TF-IDF + LR  NB  SVM  RF and DistilBERT baselines; pruning, quantization, coreset; ANOVA 
+ `02_coreset_alpha_mlp.ipynb`  Three-way hybrid coreset (k-Center + Uncertainty + Random) with a learnable α-MLP that predicts mixing weights 
  `03_module1_distilbert.ipynb`  DistilBERT training (3 seeds), pruning, INT8 quantization; saves `bert_s0.pt` 
  `04_module2_rag_gradio_demo.ipynb`  RAG pipeline, conversational symptom checker, evaluation, Gradio demo 
 
